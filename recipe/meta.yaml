@@ -3,7 +3,7 @@
 
 package:
   name: r-autometric
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8d6699462922c307982a2f7b7a088b9501c031e99e95842fb2a9e368d19962b6
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
